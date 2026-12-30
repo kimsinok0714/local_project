@@ -1,1 +1,1 @@
-This is 리드미파일입니다.
+This is README.md 파일입니다.
